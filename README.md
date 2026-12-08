@@ -15,9 +15,9 @@ This gamescope extension takes advantage of the above, and adds gamescope and it
 
 ### Releases
 
-- `branch/24.08` and earlier: EoL
-- `branch/25.08`: maintained, pegged at `3.16` due to lack of Vulkan `1.4.335`
-- `branch/26.08`: maintained
+- [`branch/24.08`](https://github.com/flathub/org.freedesktop.Platform.VulkanLayer.gamescope/tree/branch/24.08) and earlier: EoL
+- [`branch/25.08`](https://github.com/flathub/org.freedesktop.Platform.VulkanLayer.gamescope/tree/branch/25.08): maintained, pegged at `3.16` due to lack of Vulkan `1.4.335`
+- [`branch/26.08`](https://github.com/flathub/org.freedesktop.Platform.VulkanLayer.gamescope/tree/branch/26.08): maintained
 
 ### Notes
 
