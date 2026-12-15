@@ -29,4 +29,4 @@ jobs:
           GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          args: --update --never-fork ${{ env.FLATPAK_ID }}.yml
+          args: --update --require-important-update --never-fork ${{ env.FLATPAK_ID }}.yml
