@@ -16,6 +16,8 @@ sources:
       project-id: 5781
       stable-only: true
       url-template: https://gitlab.freedesktop.org/libinput/libinput/-/archive/$version/libinput-$version.tar.gz
+      versions:
+        '<': '1.33'
 cleanup:
   - /bin
   - /etc

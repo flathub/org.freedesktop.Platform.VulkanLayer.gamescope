@@ -11,6 +11,8 @@ sources:
       project-id: 180949
       stable-only: true
       url-template: https://xorg.freedesktop.org/archive/individual/xserver/xwayland-$version.tar.xz
+      versions:
+        '<': '26'
 cleanup:
   - /lib/xorg
   - /lib/pkgconfig
