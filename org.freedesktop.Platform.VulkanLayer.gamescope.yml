@@ -33,8 +33,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/ValveSoftware/gamescope.git
-        commit: 1058731efb46f634d3cec0b354aa2d40ad85b5df
-        tag: 3.17.1
+        commit: 87b52b06af91aaf5339264a437ea97f070793c7e
+        tag: 3.17.3
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
